@@ -1,0 +1,25 @@
+/* App-specific helpers (no theme overrides) */
+
+/* Studies images: keep uniform sizes */
+.studies-photo-thumb {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+
+.studies-photo-preview {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+}
+
+.studies-photo-detail {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.carousel-item img {
+    height: 350px;
+    object-fit: cover;
+}
